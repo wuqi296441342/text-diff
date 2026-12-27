@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text Diff · 本地合同/文档改稿核对与敏感值打码</title>
+<style>
+body{max-width:780px;margin:48px auto;padding:0 24px;font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1f2328}
+h1{font-size:28px;margin-bottom:8px}
+h2{font-size:20px;margin-top:32px;border-bottom:1px solid #d0d7de;padding-bottom:6px}
+a{color:#0969da}
+code,pre{background:#f6f8fa;border-radius:4px}
+code{padding:2px 5px}
+pre{padding:12px 16px;overflow-x:auto;font-size:14px}
+li{margin:6px 0}
+.lead{color:#57606a;font-size:17px}
+.buy{display:inline-block;background:#0969da;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:600;margin:10px 0}
+.buy:hover{background:#0757ab}
+.note{background:#fbefff;border-left:4px solid #8250df;padding:10px 14px;margin:18px 0}
+.foot{color:#57606a;font-size:13px;margin-top:40px;border-top:1px solid #d0d7de;padding-top:14px}
+</style>
+</head>
+<body>
+<h1>Text Diff · 本地改稿核对</h1>
+<p class="lead">本地逐行对比两份合同 / 文档改稿，手机号、身份证、银行卡、邮箱、API Key 自动打码，导出高亮对照报告，全文不上传。</p>
+
+<div class="note">纯本地单文件 · 零依赖 · 零账号 · 不联网 · 不上传原文</div>
+
+<ul>
+  <li>逐行对比 <code>.txt</code> / <code>.md</code> / <code>.csv</code> / <code>.json</code>，标出新增、删除、相同段落</li>
+  <li>手机号 / 身份证 / 银行卡 / 邮箱 / API Key 自动打码，报告可安全外发</li>
+  <li>统计新增行、删除行、改动块与相似度</li>
+  <li>导出 HTML 高亮对照页 + Markdown 变更清单 + CSV + JSON 明细</li>
+  <li>免费版单次最多 200 行；<strong>¥29 买断</strong>解锁无限行 + 批量文件夹 + 自定义打码关键词</li>
+</ul>
+
+<h2>快速试用</h2>
+<pre>python text_diff.py init
+python text_diff.py diff --a old.md --b new.md --out dist</pre>
+
+<h2>Pro 激活</h2>
+<pre>python text_diff.py verify --code 你的授权码
+set TD_CODE=你的授权码</pre>
+<p>付款后爱发电自动发送一码一单的 Pro 授权码，长期有效。</p>
+
+<p><a class="buy" href="https://afdian.com/a/local-ai-tools?plan_id=5b5d7874019711f2818d525400c8052f">¥29 买断 · 微信 / 支付宝（爱发电自动发码）</a></p>
+
+<h2>适合谁</h2>
+<ul>
+  <li>自由职业者 / 小团队：核对合同、报价单、方案改版，不再肉眼逐行找</li>
+  <li>法务 / 行政：对比协议版本，导出打码后的安全对照件发给外部</li>
+  <li>开发者：核对配置、脚本、接口文档变更</li>
+</ul>
+
+<h2>隐私</h2>
+<p>全部比对与打码都在本机完成，不调用在线接口，不上传任何一行原文。</p>
+
+<p class="foot">Text Diff · 本地工具系列 · 26/26 实测通过 · 购买支持：爱发电（微信 / 支付宝）</p>
+</body>
+</html>
